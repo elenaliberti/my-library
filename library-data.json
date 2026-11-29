@@ -27228,6 +27228,43 @@
       "readingStartedAt": "2026-11-01T09:49:51.267Z",
       "coverIcon": "https://m.media-amazon.com/images/I/91p3ZBrdxdL.jpg",
       "waitingOnChap": false
+    },
+    {
+      "url": "https://archiveofourown.org/works/59373901",
+      "title": "Facing the Sun",
+      "author": "VentiAlatus",
+      "fandom": "Percy Jackson and the Olympians - Rick Riordan",
+      "rating": "Mature",
+      "pairing": "Apollo/Percy Jackson",
+      "tags": [
+        "Reincarnation",
+        "Deity Percy Jackson",
+        "Camp Half-Blood (Percy Jackson)",
+        "Protective Poseidon (Percy Jackson)",
+        "Protective Apollo (Percy Jackson)",
+        "Good Parent Apollo (Percy Jackson)",
+        "Apollo/Percy Jackson"
+      ],
+      "description": "Percy hasn't been feeling well since the end of the second war. He's not sure what's happening, but along with the sickness also comes the memories.\n\nPercy's the reincarnation of Hyacinthus.\n\nI'm not great at summarizing, but I hope you'll give this fic a chance.",
+      "words": 234113,
+      "hearts": 14030,
+      "chaptersPosted": 98,
+      "chaptersTotal": 98,
+      "id": "1795971344237_3feeu8kql3a",
+      "type": "ff",
+      "status": "TBR",
+      "genre": "",
+      "section": "",
+      "pages": null,
+      "userRating": 0,
+      "notes": "",
+      "oneshot": false,
+      "finishedAt": null,
+      "readCount": 0,
+      "readDates": [],
+      "progress": null,
+      "_addedAt": 997,
+      "_modAt": "2026-11-29T16:55:44.236Z"
     }
   ],
   "folderConfig": {
@@ -28471,10 +28508,11 @@
         "HP: EWE",
         "Alternate Universe - Zombie Apocalypse",
         "Fast Zombies",
-        "Canon-Typical Violence"
+        "Canon-Typical Violence",
+        "Violence"
       ],
       "section": "trope",
-      "_modAt": "2026-11-29T16:31:51.549Z"
+      "_modAt": "2026-11-29T16:36:42.761Z"
     },
     "ff|Harry Potter - J. K. Rowling|group_marauders_founders": {
       "displayName": "Marauders & Founders Era",
@@ -28675,6 +28713,7 @@
     "1784839526472_lonwmlyf": "2026-07-24T13:46:14.800Z",
     "book_1782756764570_10": "2026-07-24T20:38:23.419Z",
     "1784839526473_75ewp06m": "2026-07-24T20:45:09.218Z",
-    "book_118": "2026-07-24T22:29:53.648Z"
+    "book_118": "2026-07-24T22:29:53.648Z",
+    "1795971174395_dhisfkwfxd": "2026-11-29T16:55:31.084Z"
   }
 }
